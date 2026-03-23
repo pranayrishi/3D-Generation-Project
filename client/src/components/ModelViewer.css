@@ -1,0 +1,55 @@
+.model-viewer {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.viewer-header {
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.viewer-header h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.viewer-header p {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.canvas-container {
+  width: 100%;
+  height: 500px;
+  background: #f8f9fa;
+  position: relative;
+}
+
+.canvas-container canvas {
+  display: block;
+}
+
+.viewer-info {
+  padding: 1.5rem;
+  background: #f8f9fa;
+  border-top: 1px solid #e0e0e0;
+}
+
+.viewer-info p {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.viewer-info strong {
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .canvas-container {
+    height: 400px;
+  }
+}
